@@ -9,10 +9,10 @@
 
 ---
 
-### core skills (.md)
+### skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,lua,nodejs,cloudflare,css,html,git&theme=dark" alt="core skills" />
+  <img src="https://skillicons.dev/icons?i=cpp,lua,nodejs,css,html,git&theme=dark" alt="core skills" />
 </p>
 
 - **languages**: c++ • lua • luau
